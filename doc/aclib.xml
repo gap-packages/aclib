@@ -92,7 +92,7 @@ We can use the polycyclic presentations of almost crystallographic
 groups to exhibit structure information on these groups. For example,
 we can determine their Fitting subgroup and ask group-theoretic
 questions about this nilpotent group. The factor <M>G / Fitt(G)</M> of an
-almost crystallographic group <M>G</M> is called <E>holonomy group</E>. We
+almost crystallographic group <M>G</M> is called the <E>holonomy group</E>. We
 provide access to this factor of a pcp group via the following
 functions. Let <M>G</M> be an almost crystallographic pcp group.
 <ManSection>
