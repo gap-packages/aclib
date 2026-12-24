@@ -1,5 +1,13 @@
 This file describes changes in the AClib package.
 
+## 1.5 (2026-12-24)
+
+  - Load `SpaceGroup` and the other functions for crystallographic groups as a
+    package extension, so that they are available whenever CrystCat is loaded,
+    no matter which of the two packages is loaded first
+  - Require GAP >= 4.13
+  - Add DOIs to the bibliography
+
 ## 1.4 (2026-08-12)
 
   - Convert the manual to GAPDoc, built with AutoDoc via `makedoc.g`

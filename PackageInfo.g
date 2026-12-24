@@ -7,8 +7,8 @@ SetPackageInfo( rec(
 
 PackageName := "AClib",
 Subtitle := "Almost Crystallographic Groups - A Library and Algorithms",
-Version := "1.4",
-Date := "12/08/2026", # dd/mm/yyyy format
+Version := "1.5",
+Date := "24/12/2026", # dd/mm/yyyy format
 License := "Artistic-2.0",
 
 Persons := [
